@@ -2,6 +2,8 @@
 
 Hyperlocal Sports Player & Game Discovery Platform
 
+📱 **Download the app & try it:** https://nitin-verma15.github.io/playmate-sports-platform/
+
 📊 **Final presentation:** [docs/PlayMate-Final-Presentation.pdf](docs/PlayMate-Final-Presentation.pdf)
 
 ## About
