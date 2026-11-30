@@ -2,6 +2,8 @@
 
 Hyperlocal Sports Player & Game Discovery Platform
 
+📊 **Final presentation:** [docs/PlayMate-Final-Presentation.pdf](docs/PlayMate-Final-Presentation.pdf)
+
 ## About
 
 PlayMate is a college-level mobile application that helps users
